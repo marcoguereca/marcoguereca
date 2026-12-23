@@ -14,22 +14,20 @@ I designed a handheld console around the ESP32-S3, from the schematic and PCB la
 
 <br clear="right">
 
-### [TITAN](https://github.com/marcoguereca/TITAN-MiniSumo) · Mark 8.5 mini sumo
+### [TITAN](projects/TITAN.md) · Mark 8.5 mini sumo
 
-I designed two side blades that can open independently or together. The ESP32-C3 firmware maps a Bluetooth controller to the drive motors and both servos, and sets both motor speeds to zero if the connection drops.
+A competition-focused mini sumo robot developed through multiple design iterations, integrating mechanical design, embedded electronics, control and hands-on prototyping.
 
 <p align="center">
-  <a href="https://github.com/marcoguereca/TITAN-MiniSumo"><img width="59%" alt="TITAN Mark 8.5 CAD visualization in the real orange and white color scheme" src="https://raw.githubusercontent.com/marcoguereca/TITAN-MiniSumo/main/wiki/images/titan-8-5-cad-color.png"></a>
-  <a href="https://github.com/marcoguereca/TITAN-MiniSumo"><img width="27%" alt="Physical TITAN Mark 8.5 prototype with the background removed" src="https://raw.githubusercontent.com/marcoguereca/TITAN-MiniSumo/main/wiki/images/titan-8-5-prototype.png"></a>
+  <a href="projects/TITAN.md"><img width="59%" alt="TITAN Mark 8.5 design visualization" src="assets/titan-8-5-cad-color.png"></a>
+  <a href="projects/TITAN.md"><img width="27%" alt="Physical TITAN Mark 8.5 prototype" src="assets/titan-8-5-prototype.png"></a>
 </p>
 
-<p align="center"><sub>CAD visualization · Physical prototype</sub></p>
+<p align="center"><sub>Design visualization · Physical prototype</sub></p>
 
-[Exploded view](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Mecanica.md) · [8.4 reference PCB](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Electronica.md) · [Control logic](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Control.md)
+[Project overview](projects/TITAN.md)
 
-<br clear="right">
-
-**[Mark series](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Serie-Mark.md)** · [2 Ashura](https://github.com/marcoguereca/Ashura-MiniSumo) → [3 Black Spartan](https://github.com/marcoguereca/Black-Spartan-MiniSumo) → [4 Tankman](https://github.com/marcoguereca/Tankman-MegaSumo) → [8 TITAN](https://github.com/marcoguereca/TITAN-MiniSumo) → [10 Artemis](https://github.com/marcoguereca/Artemis-Modular-Robot) → [11 Hércules](https://github.com/marcoguereca/Hercules-MiniSumo)
+**Mark series** · [2 Ashura](https://github.com/marcoguereca/Ashura-MiniSumo) → [3 Black Spartan](https://github.com/marcoguereca/Black-Spartan-MiniSumo) → [4 Tankman](https://github.com/marcoguereca/Tankman-MegaSumo) → [8 TITAN](projects/TITAN.md) → [10 Artemis](https://github.com/marcoguereca/Artemis-Modular-Robot) → [11 Hércules](https://github.com/marcoguereca/Hercules-MiniSumo)
 
 ### [MiniSumo Simulator](https://github.com/marcoguereca/MiniSumo-Simulator) · Competition robotics
 
