@@ -14,6 +14,18 @@ I designed a handheld console around the ESP32-S3, from the schematic and PCB la
 
 <br clear="right">
 
+<a href="https://github.com/marcoguereca/TITAN-MiniSumo"><img align="right" width="32%" alt="CAD render of TITAN 8.5 with both side blades extended" src="https://raw.githubusercontent.com/marcoguereca/marcoguereca/main/assets/titan-8-5.png"></a>
+
+### [TITAN](https://github.com/marcoguereca/TITAN-MiniSumo) · Mark 8.5 mini sumo
+
+I designed two side blades that can open independently or together. The ESP32-C3 firmware maps a Bluetooth controller to the drive motors and both servos, and sets both motor speeds to zero if the connection drops.
+
+[Exploded view](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Mecanica.md) · [8.4 reference PCB](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Electronica.md) · [Control logic](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Control.md)
+
+<br clear="right">
+
+**[Mark series](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Serie-Mark.md)** · [2 Ashura](https://github.com/marcoguereca/Ashura-MiniSumo) → [3 Black Spartan](https://github.com/marcoguereca/Black-Spartan-MiniSumo) → [4 Tankman](https://github.com/marcoguereca/Tankman-MegaSumo) → [8 TITAN](https://github.com/marcoguereca/TITAN-MiniSumo) → [10 Artemis](https://github.com/marcoguereca/Artemis-Modular-Robot) → [11 Hércules](https://github.com/marcoguereca/Hercules-MiniSumo)
+
 ### [MiniSumo Simulator](https://github.com/marcoguereca/MiniSumo-Simulator) · Competition robotics
 
 How does changing wheel radius or track width affect a robot's turning response? I built a Python simulator to explore those trade-offs and practice driving against a bot or another player.
