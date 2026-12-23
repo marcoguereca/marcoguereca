@@ -14,11 +14,16 @@ I designed a handheld console around the ESP32-S3, from the schematic and PCB la
 
 <br clear="right">
 
-<a href="https://github.com/marcoguereca/TITAN-MiniSumo"><img align="right" width="32%" alt="CAD render of TITAN 8.5 with both side blades extended" src="https://raw.githubusercontent.com/marcoguereca/marcoguereca/main/assets/titan-8-5.png"></a>
-
 ### [TITAN](https://github.com/marcoguereca/TITAN-MiniSumo) · Mark 8.5 mini sumo
 
 I designed two side blades that can open independently or together. The ESP32-C3 firmware maps a Bluetooth controller to the drive motors and both servos, and sets both motor speeds to zero if the connection drops.
+
+<p align="center">
+  <a href="https://github.com/marcoguereca/TITAN-MiniSumo"><img width="59%" alt="TITAN Mark 8.5 CAD visualization in the real orange and white color scheme" src="https://raw.githubusercontent.com/marcoguereca/TITAN-MiniSumo/main/wiki/images/titan-8-5-cad-color.png"></a>
+  <a href="https://github.com/marcoguereca/TITAN-MiniSumo"><img width="27%" alt="Physical TITAN Mark 8.5 prototype with the background removed" src="https://raw.githubusercontent.com/marcoguereca/TITAN-MiniSumo/main/wiki/images/titan-8-5-prototype.png"></a>
+</p>
+
+<p align="center"><sub>CAD visualization · Physical prototype</sub></p>
 
 [Exploded view](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Mecanica.md) · [8.4 reference PCB](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Electronica.md) · [Control logic](https://github.com/marcoguereca/TITAN-MiniSumo/blob/main/wiki/Control.md)
 
