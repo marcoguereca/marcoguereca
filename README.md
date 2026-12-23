@@ -1,6 +1,6 @@
-# Marco Güereca
+# Marco Guereca
 
-I study engineering at Universidad Anáhuac Querétaro, Mexico. I design circuit boards, write firmware and build robots for mini sumo competitions with DELTA Robotics.
+I study engineering. I design circuit boards, write firmware and build robots for mini sumo competitions with DELTA Robotics.
 
 ## Selected work
 
